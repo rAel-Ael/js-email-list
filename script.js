@@ -3,12 +3,15 @@ const generationMail = document.querySelector('#generationMail');
 const apiURL = 'https://flynn.boolean.careers/exercises/api/random/mail';
 
 
+function generaLista() {
+
+    emailList.innerHTML = '';
 
 for (let i = 0; i < 10; i++) {
-
+    
 
     fetch(apiURL)
-
+        
         .then((risposta) => {
             return risposta.json();
         })
@@ -25,12 +28,18 @@ for (let i = 0; i < 10; i++) {
 
         })
 
+        
     
-}  
+}
+
+    
+    
+}
+
+generationMail.addEventListener('click', function () {
+    generaLista();
 
 
-
-
-
+})  
 
 

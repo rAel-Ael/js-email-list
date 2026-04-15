@@ -9,5 +9,6 @@ body {
 }
 
 .card {
+    padding: 0px 6px;
     box-shadow: 0 4px 15px rgba(17, 17, 17, 0.8);
 }

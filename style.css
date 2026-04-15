@@ -1,0 +1,13 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(37, 59, 77);
+}
+
+.card {
+    box-shadow: 0 4px 15px rgba(17, 17, 17, 0.8);
+}
